@@ -224,7 +224,7 @@ The first runs 196 tests: unit tests for the markup removal, the repeat collapsi
 
 ## License
 
-MIT. See `LICENSE`.
+Apache 2.0. See `LICENSE`.
 
 ## Built at San Diego AI Studio
 
